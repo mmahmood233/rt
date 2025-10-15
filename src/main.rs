@@ -63,7 +63,7 @@ fn main() -> io::Result<()> {
             
             scene.add_object(Box::new(Sphere::new(
                 Vec3::new(0.0, 0.0, -3.0),
-                1.2,
+                0.8,  // Reduced from 1.2 to 0.8 (smaller sphere)
                 Material::green(),
             )));
             
